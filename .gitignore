@@ -1,0 +1,103 @@
+# Python-specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# JupyterNotebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data and Large Files
+*.csv
+*.tsv
+data/
+datasets/
+*.h5
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Model Files and Checkpoints
+pretrained_models/*.pt
+pretrained_models/*.pth
+pretrained_models/*.ckpt
+checkpoint*/
+*.bin
+*.safetensors
+
+# Logs and Outputs
+logs/
+*.log
+output/
+results/
+*.txt
+!README.txt
+!requirements.txt
+
+# OS-specific
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Directory-specific ignores
+.streamlit/
+
+# Keep docs but ignore certain files
+docs/**/*.log
+docs/**/*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Keep pretrained_models directory but ignore large files
+!pretrained_models/.gitkeep
